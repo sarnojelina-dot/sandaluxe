@@ -1,0 +1,28 @@
+SANDALUXE | Customer photos in NetBeans
+Extract into a NEW folder. Close the previous project. Open SANDALUXE_Ant.
+Source Packages > sandaluxe > HomeForm.java > Design. ShopForm.java works too.
+No database connection is needed to edit the form.
+
+Home has four product cards. Shop has eight. In Navigator expand workspacePanel
+> productHost > productCard1 > photo1. Select the JLabel, then Properties >
+icon > ... > Import to Project. Use a unique file name in sandaluxe/images.
+Choose Image Within Project, select the imported JPG or PNG and press OK.
+Save, Clean and Build, then Run with MySQL started. Keep the component name.
+Home banner = heroImage. Small sidebar picture = sideSidebarArt.
+
+For the SAME photo on both pages replace src/sandaluxe/images/product1.jpg
+through product8.jpg as needed with real JPGs using the same filenames.
+Keep the default icon references for this method. Close and reopen Design
+to reload a cached image. Use the same filename in the database image field.
+Slot order: Pearl, Luna, Bella, Aurora, Daisy, Rosie, Isla, Celeste.
+For matching previews use images up to 223 x 142 px for both pages.
+Home alone supports 223 x 168 px, banner 518 x 226, sidebar 220 x 144.
+Larger pictures can look cropped in the IDE. The running app scales them.
+
+A custom icon set via Properties overrides the database photo on that form
+for the matching product name. Keep the Design nameLabel text identical to
+the store name. Restore the original productN.jpg icon to resume database
+photos. For new products use the Products screen. Design displays sample
+values while Run loads actual product names, stock, prices and account details.
+
+The eight starter styles and banners use AI-generated sample photos. All sizes of a style share one image. Preview screenshots are in the Previews folder.
